@@ -1,0 +1,14 @@
+C:\Users\Abode\Desktop\bank mangment\bin\Debug\net9.0\bank mangment.exe
+C:\Users\Abode\Desktop\bank mangment\bin\Debug\net9.0\bank mangment.deps.json
+C:\Users\Abode\Desktop\bank mangment\bin\Debug\net9.0\bank mangment.runtimeconfig.json
+C:\Users\Abode\Desktop\bank mangment\bin\Debug\net9.0\bank mangment.dll
+C:\Users\Abode\Desktop\bank mangment\bin\Debug\net9.0\bank mangment.pdb
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\bank mangment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\bank mangment.AssemblyInfoInputs.cache
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\bank mangment.AssemblyInfo.cs
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\bank mangment.csproj.CoreCompileInputs.cache
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\bank mangment.dll
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\refint\bank mangment.dll
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\bank mangment.pdb
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\bank mangment.genruntimeconfig.cache
+C:\Users\Abode\Desktop\bank mangment\obj\Debug\net9.0\ref\bank mangment.dll
